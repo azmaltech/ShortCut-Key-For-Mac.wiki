@@ -1,0 +1,16 @@
+https://support.apple.com/en-us/HT201236
+Command-SpaceBar = Spotlight search field
+
+Command ⌘
+Shift ⇧
+Option ⌥
+Control ⌃
+Caps Lock ⇪
+Fn
+
+Shift-Command-3	= Screenshot: Take a screenshot of the entire screen. Learn more screenshot shortcuts.
+
+Jump to Definition = ⇧⌘D = Shift-Command-D
+Go Back = ⌃⌘⇠ = Control-Command-Left Arrow
+Duplicate = Command-D 
+Emoji and Symbol = control-command-spacebar
